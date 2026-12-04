@@ -11,6 +11,13 @@ export const DIAS_NOVIDADE = 21
 
 export const novidades = [
   {
+    data: '2026-12-04',
+    titulo: 'Auditoria das skills: 15 skills revisadas e atualizadas',
+    tipo: 'mudou',
+    corpo:
+      'Os quatro plugins subiram de versão: <strong>vixlens-brand</strong> 0.10.0, <strong>vixlens-ui</strong> 0.7.0, <strong>vixlens-catalogo</strong> 0.16.0 e <strong>vixlens-relatorios</strong> 0.2.0. O <code>/treinamento</code> volta a montar o deck em pastas com espaço no nome. A <code>/promovix</code> traz os modelos com o Airwear corrigido. A <code>/tabela-optica-figma</code> segue as regras da Tabela 2027. O <code>/instagram</code> agendado só faz o que a tarefa listar. O <code>/transitionsvix</code> não sobe mais os Excel sozinho. As skills de documento (<code>/comunicado-interno</code>, <code>/manual-cliente</code>, <code>/proposta-comercial</code>) usam só os callouts que existem no Design System. Para receber, digite <code>/atualizar-skills</code> no Claude Code.',
+  },
+  {
     data: '2026-11-06',
     titulo: 'Postiz no catálogo',
     tipo: 'novo',

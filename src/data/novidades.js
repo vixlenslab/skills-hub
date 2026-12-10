@@ -11,6 +11,13 @@ export const DIAS_NOVIDADE = 21
 
 export const novidades = [
   {
+    data: '2026-12-10',
+    titulo: 'Tabela no Figma com o Reflecta You',
+    tipo: 'mudou',
+    corpo:
+      'O simulador de markup passou para a Tabela Vixlens 2027, e a <code>/tabela-optica-figma</code> (<strong>vixlens-catalogo</strong> 0.17.0) acompanha: o Reflecta You entra como 5ª coluna de preço, o Reflecta Express ganha a bolinha do residual (verde ou azul) e entram a Optfácil GO e o Lenza 1.60. Gere o CSV de novo no simulador antes de montar a tabela. Para receber, digite <code>/atualizar-skills</code> no Claude Code.',
+  },
+  {
     data: '2026-12-04',
     titulo: 'Auditoria das skills: 15 skills revisadas e atualizadas',
     tipo: 'mudou',

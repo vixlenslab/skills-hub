@@ -227,17 +227,17 @@ export const guia = {
           ],
           "rows": [
             [
-              "<strong>Opus 4.8</strong>",
+              "<strong>Opus 5.6</strong>",
               "Tarefa difícil, análise complexa, código desafiador. Quando qualidade importa mais que velocidade.",
               "☕ (vai buscar café)"
             ],
             [
-              "<strong>Sonnet 4.6</strong>",
+              "<strong>Sonnet 5.6</strong>",
               "90% das tarefas. Ótimo equilíbrio. Padrão inteligente.",
               "⚡ rápido"
             ],
             [
-              "<strong>Haiku 4.5</strong>",
+              "<strong>Haiku 5.5</strong>",
               "Respostas rápidas, resumos, tasks simples.",
               "🚀 muito rápido"
             ]

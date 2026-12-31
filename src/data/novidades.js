@@ -11,6 +11,13 @@ export const DIAS_NOVIDADE = 21
 
 export const novidades = [
   {
+    data: '2026-12-31',
+    titulo: 'Tabela no Figma com o visual de 2027',
+    tipo: 'mudou',
+    corpo:
+      'A <code>/tabela-optica-figma</code> (<strong>vixlens-catalogo</strong> 0.18.0) monta a tabela no visual da Tabela Vixlens 2027: cabeçalho branco com a cor da família, gráfico e tecnologias, banner só com foto e preços em cartões. O simulador de markup agora mostra a data da última atualização e o que mudou. Para receber a skill, digite <code>/atualizar-skills</code> no Claude Code.',
+  },
+  {
     data: '2026-12-10',
     titulo: 'Tabela no Figma com o Reflecta You',
     tipo: 'mudou',
